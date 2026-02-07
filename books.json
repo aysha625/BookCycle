@@ -1,0 +1,36 @@
+[
+  {
+    "id": "1",
+    "title": "The Great Gatsby",
+    "author": "F. Scott Fitzgerald",
+    "price": 10,
+    "condition": "Good",
+    "type": "Buy",
+    "status": "Available",
+    "imageUrl": "https://images.unsplash.com/photo-1544947950-fa07a98d237f?auto=format&fit=crop&q=80&w=800",
+    "description": "Classic novel."
+  },
+  {
+    "id": "2",
+    "title": "Clean Code",
+    "author": "Robert C. Martin",
+    "price": 25,
+    "condition": "Like New",
+    "type": "Buy",
+    "status": "Available",
+    "imageUrl": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&q=80&w=800",
+    "description": "Programming classic."
+  },
+  {
+    "id": "1770380597216",
+    "title": "Half Girlfriend",
+    "author": "Chetan Bhagat",
+    "price": 25,
+    "description": "Good",
+    "condition": "Used",
+    "type": "Rent",
+    "status": "Available",
+    "imageUrl": "https://images.unsplash.com/photo-1543002588-bfa74002ed7e?auto=format&fit=crop&q=80&w=800",
+    "createdAt": "2026-02-06T12:23:17.217Z"
+  }
+]
